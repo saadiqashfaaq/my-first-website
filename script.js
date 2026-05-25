@@ -42,3 +42,4 @@ function changeText() {
 
   textChanged = !textChanged;
 }
+console.log("Hello Saadiq");
