@@ -42,4 +42,11 @@ function changeText() {
 
   textChanged = !textChanged;
 }
-console.log("Hello Saadiq");
+function showGreeting() {
+  let name = "Saadiq";
+
+  console.log("Button clicked");  // 👈 test line
+
+  document.getElementById("greetingText").innerText =
+    "Hello " + name + "!";
+}
