@@ -50,3 +50,18 @@ function showGreeting() {
   document.getElementById("greetingText").innerText =
     "Hello " + name + "!";
 }
+
+function checkAge() {
+  let age = document.getElementById("ageInput").value;
+
+  if (age === "") {
+    document.getElementById("ageResult").innerText =
+      "⚠️ Please enter your age";
+  } else if (age >= 18) {
+    document.getElementById("ageResult").innerText =
+      "✅ You are an adult";
+  } else {
+    document.getElementById("ageResult").innerText =
+      "❌ You are a minor";
+  }
+}
